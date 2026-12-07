@@ -30,7 +30,7 @@ done
 social_raw=$(mktemp)
 trap 'rm -f "$social_raw"' EXIT INT TERM
 
-for social_diagram in gpu-readiness-boundaries csi-node-registration; do
+for social_diagram in gpu-readiness-boundaries csi-node-registration two-tenants-one-cidr; do
   social_source=$diagram_dir/$social_diagram.drawio
   social_output=$site_dir/static/images/writing/$social_diagram.png
 

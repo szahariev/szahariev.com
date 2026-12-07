@@ -1,4 +1,4 @@
-<div class="article-table" role="region" aria-label="{{ i18n "dataTable" }}" tabindex="0">
+<div class="article-table{{ if .Page.Params.compactTables }} article-table-compact{{ end }}" role="region" aria-label="{{ i18n "dataTable" }}" tabindex="0">
   <table
     {{- range $key, $value := .Attributes }}
       {{- if $value }}

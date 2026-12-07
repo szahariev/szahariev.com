@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-07T00:00:00.000Z" agent="szahariev.com" version="28.2.8" type="device">
+  <diagram id="two-tenants-one-cidr" name="Two tenants, one CIDR">
+    <mxGraphModel dx="880" dy="430" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="430" math="0" shadow="0" background="#0B0E16">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Two networks, one DNS address" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontColor=#EEF1F5;fontSize=28;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="18" width="830" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="detail" value="Both clients ask for api.svc.test. A at 10.42.0.53:53" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontColor=#A8D2FF;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="20" y="65" width="830" height="27" as="geometry"/>
+        </mxCell>
+        <mxCell id="client-label" value="CLIENT NETWORKS" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Menlo;fontColor=#8896A8;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="122" width="208" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="resolver-boundary" value="" style="rounded=1;html=0;fillColor=none;strokeColor=#2C3A52;strokeWidth=1.5;arcSize=5;" vertex="1" parent="1">
+          <mxGeometry x="268" y="111" width="592" height="265" as="geometry"/>
+        </mxCell>
+        <mxCell id="resolver-label" value="ONE RESOLVER PROCESS" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Menlo;fontColor=#8896A8;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="290" y="122" width="530" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="client-a" value="Tenant A&#xa;10.42.0.10:53000" style="rounded=1;whiteSpace=nowrap;html=0;fillColor=#141927;strokeColor=#4F8FDC;strokeWidth=1.5;arcSize=11;fontFamily=Menlo;fontColor=#EEF1F5;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="20" y="161" width="188" height="77" as="geometry"/>
+        </mxCell>
+        <mxCell id="client-b" value="Tenant B&#xa;10.42.0.10:53000" style="rounded=1;whiteSpace=nowrap;html=0;fillColor=#141927;strokeColor=#4F8FDC;strokeWidth=1.5;arcSize=11;fontFamily=Menlo;fontColor=#EEF1F5;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="20" y="274" width="188" height="77" as="geometry"/>
+        </mxCell>
+        <mxCell id="socket-a" value="Bound to vrf-a&#xa;UDP and TCP sockets" style="rounded=1;whiteSpace=nowrap;html=0;fillColor=#172B47;strokeColor=#71B0F5;strokeWidth=1.5;arcSize=11;fontFamily=Helvetica;fontColor=#EEF1F5;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="290" y="161" width="236" height="77" as="geometry"/>
+        </mxCell>
+        <mxCell id="socket-b" value="Bound to vrf-b&#xa;UDP and TCP sockets" style="rounded=1;whiteSpace=nowrap;html=0;fillColor=#172B47;strokeColor=#71B0F5;strokeWidth=1.5;arcSize=11;fontFamily=Helvetica;fontColor=#EEF1F5;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="290" y="274" width="236" height="77" as="geometry"/>
+        </mxCell>
+        <mxCell id="view-a" value="Private view A&#xa;Answer: 10.42.0.21" style="rounded=1;whiteSpace=nowrap;html=0;fillColor=#141927;strokeColor=#4F8FDC;strokeWidth=1.5;arcSize=11;fontFamily=Menlo;fontColor=#EEF1F5;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="592" y="161" width="245" height="77" as="geometry"/>
+        </mxCell>
+        <mxCell id="view-b" value="Private view B&#xa;Answer: 10.42.0.22" style="rounded=1;whiteSpace=nowrap;html=0;fillColor=#141927;strokeColor=#4F8FDC;strokeWidth=1.5;arcSize=11;fontFamily=Menlo;fontColor=#EEF1F5;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="592" y="274" width="245" height="77" as="geometry"/>
+        </mxCell>
+        <mxCell id="query-a" value="" style="edgeStyle=none;html=0;strokeColor=#71B0F5;strokeWidth=1.5;endArrow=block;endFill=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="208" y="199" as="sourcePoint"/><mxPoint x="290" y="199" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="query-b" value="" style="edgeStyle=none;html=0;strokeColor=#71B0F5;strokeWidth=1.5;endArrow=block;endFill=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="208" y="312" as="sourcePoint"/><mxPoint x="290" y="312" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="link-a" value="Link A" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=#A8D2FF;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="209" y="174" width="58" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="link-b" value="Link B" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=#A8D2FF;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="209" y="287" width="58" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="select-a" value="" style="edgeStyle=none;html=0;strokeColor=#71B0F5;strokeWidth=1.5;endArrow=block;endFill=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="526" y="199" as="sourcePoint"/><mxPoint x="592" y="199" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="select-b" value="" style="edgeStyle=none;html=0;strokeColor=#71B0F5;strokeWidth=1.5;endArrow=block;endFill=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="526" y="312" as="sourcePoint"/><mxPoint x="592" y="312" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="note" value="Same IPs, ports and DNS question. The receiving socket selects the view." style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontColor=#8896A8;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="20" y="391" width="830" height="28" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

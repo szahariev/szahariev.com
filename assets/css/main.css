@@ -705,6 +705,15 @@ p {
   border-top: 1px solid var(--steel);
 }
 
+.prose .article-table-compact table {
+  min-width: 0;
+}
+
+.prose .article-table-compact :is(th, td) {
+  min-width: 0;
+  padding-inline: clamp(0.4rem, 2vw, 1rem);
+}
+
 .prose .table-align-center {
   text-align: center;
 }
@@ -872,12 +881,26 @@ p {
   height: auto;
 }
 
+.article-diagram-compact {
+  max-width: 34rem;
+}
+
+.article-diagram-compact svg {
+  min-width: 0;
+}
+
 .article-diagram figcaption {
   max-width: 68ch;
   margin-top: 0.7rem;
   color: var(--mist);
   font-size: 0.82rem;
   line-height: 1.55;
+}
+
+.article-diagram-full-size {
+  display: block;
+  width: fit-content;
+  margin-top: 0.4rem;
 }
 
 .portrait-card {

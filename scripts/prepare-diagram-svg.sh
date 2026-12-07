@@ -28,6 +28,21 @@ case "$(basename -- "$diagram")" in
     diagram_title='CSI node registration and driver sockets'
     diagram_description='The node driver registrar creates a registration socket under the actual kubelet root. Kubelet discovers the driver there and uses a separate CSI socket to call the node plugin. The host endpoint and the path inside the Pod are different views of that socket.'
     ;;
+  two-tenants-one-cidr.svg)
+    diagram_id=two-tenants-one-cidr
+    diagram_title='Two networks, one DNS address'
+    diagram_description='Both tenants ask for the same DNS name from the same IP address and port. Two virtual Ethernet links lead to different VRFs on the resolver side. In one resolver process, sockets bound to VRF A select private view A and return 10.42.0.21. Sockets bound to VRF B select private view B and return 10.42.0.22.'
+    ;;
+  two-tenants-one-cidr-fleets.svg)
+    diagram_id=two-tenants-one-cidr-fleets
+    diagram_title='Dedicated and shared DNS fleets'
+    diagram_description='Network A and network B both use 10.42.0.0/24. With dedicated fleets, each network reaches its own DNS fleet and private view. With a shared fleet, both networks reach the same DNS replicas but still have separate private views.'
+    ;;
+  two-tenants-one-cidr-upstream.svg)
+    diagram_id=two-tenants-one-cidr-upstream
+    diagram_title='Stopping the upstream DNS process'
+    diagram_description='Before the stop, the forwarded query returns 192.0.2.80. While the upstream is stopped, that query returns SERVFAIL. After restart, it returns 192.0.2.80 again. Private lookups return the same A records or NXDOMAIN throughout.'
+    ;;
   sovereignty-control-path-bg.svg)
     diagram_id=control-path-bg
     diagram_title='Пълният път на управление в облака'

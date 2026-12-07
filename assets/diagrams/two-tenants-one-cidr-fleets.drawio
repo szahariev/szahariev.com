@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-07T00:00:00.000Z" agent="szahariev.com" version="28.2.8" type="device">
+  <diagram id="two-tenants-one-cidr-fleets" name="Dedicated and shared DNS fleets">
+    <mxGraphModel dx="600" dy="346" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="600" pageHeight="346" math="0" shadow="0" background="#0B0E16">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Dedicated and shared DNS fleets" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontColor=#EEF1F5;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="10" y="13" width="580" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="dedicated" value="DEDICATED FLEETS" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Menlo;fontColor=#8896A8;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="10" y="62" width="270" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="shared" value="SHARED FLEET" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Menlo;fontColor=#8896A8;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="62" width="270" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="separator" value="" style="edgeStyle=none;html=0;strokeColor=#2C3A52;strokeWidth=1.5;endArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="300" y="62" as="sourcePoint"/><mxPoint x="300" y="282" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="dedicated-network-a" value="Network A" style="rounded=1;whiteSpace=nowrap;html=0;fillColor=#141927;strokeColor=#4F8FDC;strokeWidth=1.5;arcSize=11;fontFamily=Helvetica;fontColor=#EEF1F5;fontSize=19;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="10" y="96" width="126" height="51" as="geometry"/>
+        </mxCell>
+        <mxCell id="dedicated-network-b" value="Network B" style="rounded=1;whiteSpace=nowrap;html=0;fillColor=#141927;strokeColor=#4F8FDC;strokeWidth=1.5;arcSize=11;fontFamily=Helvetica;fontColor=#EEF1F5;fontSize=19;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="154" y="96" width="126" height="51" as="geometry"/>
+        </mxCell>
+        <mxCell id="shared-network-a" value="Network A" style="rounded=1;whiteSpace=nowrap;html=0;fillColor=#141927;strokeColor=#4F8FDC;strokeWidth=1.5;arcSize=11;fontFamily=Helvetica;fontColor=#EEF1F5;fontSize=19;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="320" y="96" width="126" height="51" as="geometry"/>
+        </mxCell>
+        <mxCell id="shared-network-b" value="Network B" style="rounded=1;whiteSpace=nowrap;html=0;fillColor=#141927;strokeColor=#4F8FDC;strokeWidth=1.5;arcSize=11;fontFamily=Helvetica;fontColor=#EEF1F5;fontSize=19;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="464" y="96" width="126" height="51" as="geometry"/>
+        </mxCell>
+        <mxCell id="dedicated-fleet-a" value="Fleet A&#xa;View A" style="rounded=1;whiteSpace=nowrap;html=0;fillColor=#141927;strokeColor=#4F8FDC;strokeWidth=1.5;arcSize=11;fontFamily=Menlo;fontColor=#EEF1F5;fontSize=18;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="10" y="187" width="126" height="95" as="geometry"/>
+        </mxCell>
+        <mxCell id="dedicated-fleet-b" value="Fleet B&#xa;View B" style="rounded=1;whiteSpace=nowrap;html=0;fillColor=#141927;strokeColor=#4F8FDC;strokeWidth=1.5;arcSize=11;fontFamily=Menlo;fontColor=#EEF1F5;fontSize=18;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="154" y="187" width="126" height="95" as="geometry"/>
+        </mxCell>
+        <mxCell id="shared-resolvers" value="" style="rounded=1;whiteSpace=nowrap;html=0;fillColor=none;strokeColor=#2C3A52;strokeWidth=1.5;arcSize=5;" vertex="1" parent="1">
+          <mxGeometry x="320" y="187" width="270" height="95" as="geometry"/>
+        </mxCell>
+        <mxCell id="shared-resolvers-label" value="Same DNS replicas" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontColor=#A8D2FF;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="334" y="195" width="243" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="shared-view-a" value="View A" style="rounded=1;whiteSpace=nowrap;html=0;fillColor=#141927;strokeColor=#4F8FDC;strokeWidth=1.5;arcSize=11;fontFamily=Menlo;fontColor=#EEF1F5;fontSize=18;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="334" y="227" width="99" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="shared-view-b" value="View B" style="rounded=1;whiteSpace=nowrap;html=0;fillColor=#141927;strokeColor=#4F8FDC;strokeWidth=1.5;arcSize=11;fontFamily=Menlo;fontColor=#EEF1F5;fontSize=18;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="478" y="227" width="99" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="query-dedicated-a" value="" style="edgeStyle=none;html=0;strokeColor=#71B0F5;strokeWidth=1.5;endArrow=block;endFill=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="73" y="147" as="sourcePoint"/><mxPoint x="73" y="186" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="query-dedicated-b" value="" style="edgeStyle=none;html=0;strokeColor=#71B0F5;strokeWidth=1.5;endArrow=block;endFill=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="217" y="147" as="sourcePoint"/><mxPoint x="217" y="186" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="query-shared-a" value="" style="edgeStyle=none;html=0;strokeColor=#71B0F5;strokeWidth=1.5;endArrow=block;endFill=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="383" y="147" as="sourcePoint"/><mxPoint x="383" y="186" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="query-shared-b" value="" style="edgeStyle=none;html=0;strokeColor=#71B0F5;strokeWidth=1.5;endArrow=block;endFill=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="527" y="147" as="sourcePoint"/><mxPoint x="527" y="186" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="overlap" value="Both networks use 10.42.0.0/24 in either mode." style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontColor=#8896A8;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="10" y="299" width="580" height="30" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

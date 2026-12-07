@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-07T00:00:00.000Z" agent="szahariev.com" version="28.2.8" type="device">
+  <diagram id="two-tenants-one-cidr-upstream" name="Upstream stop and restart">
+    <mxGraphModel dx="570" dy="330" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="570" pageHeight="330" math="0" shadow="0" background="#0B0E16">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Stopping the upstream DNS process" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontColor=#EEF1F5;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="10" y="7" width="550" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="connector-1" value="" style="edgeStyle=none;html=0;strokeColor=#71B0F5;strokeWidth=1.5;endArrow=block;endFill=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="161" y="80" as="sourcePoint"/><mxPoint x="210" y="80" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="connector-2" value="" style="edgeStyle=none;html=0;strokeColor=#71B0F5;strokeWidth=1.5;endArrow=block;endFill=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="360" y="80" as="sourcePoint"/><mxPoint x="410" y="80" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="running" value="Running" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=#A8D2FF;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry x="10" y="60" width="150" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="stopped" value="Stopped" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=#A8D2FF;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry x="210" y="60" width="150" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="restarted" value="Restarted" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=#A8D2FF;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry x="410" y="60" width="150" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="forwarded-label" value="FORWARDED QUERY" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Menlo;fontColor=#8896A8;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="10" y="113" width="550" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="forwarded-running" value="192.0.2.80" style="rounded=1;whiteSpace=nowrap;html=0;fillColor=#141927;strokeColor=#4F8FDC;strokeWidth=1.5;arcSize=11;fontFamily=Menlo;fontColor=#EEF1F5;fontSize=19;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="10" y="151" width="150" height="62" as="geometry"/>
+        </mxCell>
+        <mxCell id="forwarded-stopped" value="SERVFAIL" style="rounded=1;whiteSpace=nowrap;html=0;fillColor=#172B47;strokeColor=#71B0F5;strokeWidth=1.5;dashed=1;arcSize=11;fontFamily=Menlo;fontColor=#EEF1F5;fontSize=19;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="210" y="151" width="150" height="62" as="geometry"/>
+        </mxCell>
+        <mxCell id="forwarded-restored" value="192.0.2.80" style="rounded=1;whiteSpace=nowrap;html=0;fillColor=#141927;strokeColor=#4F8FDC;strokeWidth=1.5;arcSize=11;fontFamily=Menlo;fontColor=#EEF1F5;fontSize=19;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="410" y="151" width="150" height="62" as="geometry"/>
+        </mxCell>
+        <mxCell id="private-label" value="PRIVATE QUERIES" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Menlo;fontColor=#8896A8;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="10" y="224" width="550" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="private-all-stages" value="Same A records and NXDOMAIN at every stage" style="rounded=1;whiteSpace=nowrap;html=0;fillColor=#141927;strokeColor=#4F8FDC;strokeWidth=1.5;arcSize=11;fontFamily=Helvetica;fontColor=#EEF1F5;fontSize=19;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="10" y="262" width="550" height="62" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

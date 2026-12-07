@@ -1,11 +1,19 @@
 {{- $src := .Get "src" -}}
 {{- $caption := .Get "caption" -}}
+{{- $fullSize := .Get "fullsize" -}}
 {{- with resources.Get (printf "diagrams/%s" $src) -}}
-<figure class="article-diagram">
+<figure class="article-diagram{{ if $.Get "compact" }} article-diagram-compact{{ end }}">
   <div class="article-diagram-viewport" tabindex="0">
     {{- .Content | safeHTML -}}
   </div>
-  {{- with $caption }}<figcaption>{{ . }}</figcaption>{{ end -}}
+  {{- if or $caption $fullSize }}
+  <figcaption>
+    {{- with $caption }}{{ . }}{{ end -}}
+    {{- with $fullSize }}
+    <a class="article-diagram-full-size" href="{{ . | relURL }}" target="_blank" rel="noopener noreferrer">{{ i18n "openFullSizeDiagram" }}</a>
+    {{- end }}
+  </figcaption>
+  {{- end }}
 </figure>
 {{- else -}}
   {{- errorf "Article diagram not found: %s" $src -}}
